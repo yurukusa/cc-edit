@@ -1,0 +1,26 @@
+{
+  "name": "cc-edit",
+  "version": "1.0.0",
+  "description": "Which files does Claude Code edit most? Edit tool analysis — top files, extensions, growth ratio.",
+  "type": "module",
+  "bin": {
+    "cc-edit": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "ai",
+    "developer-tools",
+    "analytics",
+    "edit",
+    "statistics"
+  ],
+  "author": "yurukusa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
