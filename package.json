@@ -1,7 +1,7 @@
 {
   "name": "cc-edit",
   "version": "1.0.0",
-  "description": "Which files does Claude Code edit most? Edit tool analysis — top files, extensions, growth ratio.",
+  "description": "Which files does Claude Code edit most? Edit tool analysis \u2014 top files, extensions, growth ratio.",
   "type": "module",
   "bin": {
     "cc-edit": "./cli.mjs"
@@ -22,5 +22,6 @@
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
-  }
+  },
+  "homepage": "https://github.com/yurukusa/cc-edit#readme"
 }
